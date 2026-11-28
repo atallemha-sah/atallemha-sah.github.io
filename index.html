@@ -4,34 +4,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>شرح مادة هندسة المواد</title>
+<title>شرح المواد</title>
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:#0b1118;color:#e8eef5;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
-header{padding:36px 20px 12px;text-align:center}
-h1{margin:0 0 8px;font-size:1.7rem}
+header{padding:32px 20px 8px;text-align:center}
+h1{margin:0 0 6px;font-size:1.6rem}
 header p{margin:0;color:#9fb0c2}
-main{max-width:860px;margin:0 auto;padding:16px 16px 60px;display:grid;gap:22px}
-.card{background:#111a24;border:1px solid #223244;border-radius:14px;padding:16px}
-.card h2{margin:0 0 4px;font-size:1.2rem;color:#ffb84d}
-.card p{margin:0 0 12px;color:#9fb0c2;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:16px 14px 60px;display:grid;gap:12px}
+details.sub{background:#111a24;border:1px solid #223244;border-radius:14px}
+details.sub>summary{padding:16px;font-size:1.15rem;color:#ffb84d;display:flex;justify-content:space-between;align-items:baseline;gap:10px;cursor:pointer}
+summary small{color:#7f93a8;font-size:.8rem;direction:ltr}
+.in{padding:0 14px 14px}
+details.half{background:#0d151e;border:1px solid #1d2c3b;border-radius:10px;margin-top:10px}
+details.half>summary{padding:12px;cursor:pointer;color:#e8eef5}
+.v{margin:0 0 18px}
+.v h3{margin:0;font-size:1.05rem;color:#ffb84d}
+.v p{margin:0 0 8px;color:#9fb0c2;font-size:.9rem}
 video{width:100%;border-radius:10px;background:#000;direction:ltr}
+.soon{margin:6px 0 0;padding:14px;border:1px dashed #2c4157;border-radius:10px;color:#8da2b7;text-align:center}
 .note{max-width:860px;margin:0 auto;padding:0 16px 40px;color:#7f93a8;font-size:.85rem;text-align:center}
 </style>
 </head>
 <body>
 <header>
-<h1>شرح اختبارات هندسة المواد</h1>
-<p>فيديوهات شرح بطيئة من الصفر، بالعربي، لكل اختبار</p>
+<h1>شرح المواد</h1>
+<p>فيديوهات شرح بطيئة من الصفر، بالعربي</p>
 </header>
 <main>
-<section class="card"><h2>اختبار الانحناء</h2><p>Bending test</p><video controls preload="metadata" src="bending.mp4"></video></section>
-<section class="card"><h2>اختبار الضغط</h2><p>Compression test</p><video controls preload="metadata" src="compression.mp4"></video></section>
-<section class="card"><h2>اختبار الشد</h2><p>Tension test، الجزء الأول والتاني</p><video controls preload="metadata" src="tension.mp4"></video></section>
-<section class="card"><h2>اختبار القص</h2><p>Shear test</p><video controls preload="metadata" src="shear.mp4"></video></section>
-<section class="card"><h2>اختبار الصلادة</h2><p>Hardness test</p><video controls preload="metadata" src="hardness.mp4"></video></section>
+<details class="sub" id="mm"><summary><span>ميكانيكا الآلات</span><small>Machine Mechanics</small></summary><div class="in"><p class="soon">هتتضاف الليلة إن شاء الله</p></div></details><details class="sub" id="ct"><summary><span>نظرية الدوائر</span><small>Circuit Theory</small></summary><div class="in"><p class="soon">هتتضاف الليلة إن شاء الله</p></div></details><details class="sub" id="mat" open><summary><span>المواد الهندسية</span><small>Engineering Materials</small></summary><div class="in"><details class="half"><summary>الجزء الأول: Metallurgy</summary><div class="in"><p class="soon">هتتضاف الليلة إن شاء الله</p></div></details><details class="half" open><summary>الجزء الثاني: Testing of Materials</summary><div class="in"><div class="v"><h3>اختبار الانحناء</h3><p>Bending test</p><video controls preload="metadata" src="bending.mp4"></video></div><div class="v"><h3>اختبار الضغط</h3><p>Compression test</p><video controls preload="metadata" src="compression.mp4"></video></div><div class="v"><h3>اختبار الشد</h3><p>Tension test، الجزء الأول والتاني</p><video controls preload="metadata" src="tension.mp4"></video></div><div class="v"><h3>اختبار القص</h3><p>Shear test</p><video controls preload="metadata" src="shear.mp4"></video></div><div class="v"><h3>اختبار الصلادة</h3><p>Hardness test</p><video controls preload="metadata" src="hardness.mp4"></video></div></div></details></div></details><details class="sub" id="th"><summary><span>الديناميكا الحرارية</span><small>Thermodynamics</small></summary><div class="in"><p class="soon">هتتضاف الليلة إن شاء الله</p></div></details><details class="sub" id="m3"><summary><span>رياضة 3</span><small>Math 3</small></summary><div class="in"><p class="soon">هتتضاف الليلة إن شاء الله</p></div></details><details class="sub" id="cpp"><summary><span>++C</span><small>C++</small></summary><div class="in"><p class="soon">هتتضاف الليلة إن شاء الله</p></div></details>
 </main>
-<p class="note">شرح مبني على المحاضرات والشيتات. للمذاكرة فقط.</p>
+<p class="note">للمذاكرة فقط.</p>
 </body>
 </html>
