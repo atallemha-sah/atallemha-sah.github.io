@@ -15,9 +15,11 @@ jobs:
         run: |
           while read -r name url; do
             [ -z "$name" ] && continue
-            curl -fL -o "$name" "$url"
+            dl=$(curl -sL "$url" | grep -oE 'https://tmpfiles\.org/dl/[^"]+' | head -1)
+            echo "$name -> $dl"
+            curl -fL -o "$name" "$dl"
+            ls -l "$name"
           done < urls.txt
-          ls -l *.mp4
       - name: push
         run: |
           git config user.name bot
